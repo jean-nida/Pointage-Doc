@@ -11,7 +11,7 @@ Time and Attendance Documentation
 
 Version 1.0
 
-.. image:: images/image32.png
+.. image:: images/image1.png
 
 Time and attendance is the process of recording employees' arrival and departure times at their workplace in order to effectively track their attendance.
 

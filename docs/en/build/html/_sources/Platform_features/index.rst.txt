@@ -1,275 +1,283 @@
 Overview
 =========
 
-The attendance platform developed by **Kaeyros Analytics** allows clients to ensure two main functions:
+The time and attendance platform developed by **Kaeyros Analytics** offers two types of use:
 
-* **Manage attendance** and users within their own company;
-* **Distribute and administer the solution** on behalf of other client organizations (for customers with **Reseller** status).
+* **Internal Administration**: Attendance tracking and user management for your company;
+* **Distribution**: Solution management for other client organizations (function reserved for **Reseller** accounts).
 
-This section details the different usage steps, starting with logging into the administration platform.
+This guide describes step-by-step how to use the platform, from login to reporting.
 
-Logging into the Administration Platform
+Connecting to the Platform
 =====================================================
 
-Access to the administration platform is done via a web browser. Here are the steps to log in:
+The administration platform is accessed via a web browser. Here are the steps to log in:
 
-1. **Open your browser** (Google Chrome, Firefox, Edge, etc.)
-2. Enter the following URL: `https://pointing-front.kaeyros.org`
-3. Enter the **credentials provided** during the subscription to the **service** (email address and password)
-4. Click **"Login"** to access your account.
+* **Open your browser** (Google Chrome, Firefox, Edge, etc.);
+* Enter the following URL: "https://pointing-front.kaeyros.org";
+* Enter the **login details** provided when you subscribed to the **service** (email address and password);
+* Click on **"Login"** to access your account.
 
 .. image:: ../images/image1.png
 
-If you forget your password, please contact us to obtain a new one. Once logged in, you will be redirected to the reporting dashboard, where you can view employees’ attendance data for a given day.
+If you forget your password, please contact us to obtain a new one.
+Once logged in, you will have direct access to the attendance logs, where you can view employee attendance data for the day of your choice.
 
 .. image:: ../images/image2.png
 
-Reporting Dashboard
+Attendance Logs
 ====================================
 
-Once connected to the dashboard, you can view daily attendance, manually enter attendance, download the attendance report, and consult global reporting.
+Once logged in to the attendance logs, you can:
 
-**i. Navigating between days**
-Navigation between days is done using the following two buttons:
+* view attendance for a given day,
+* manually enter attendance,
+* download the attendance report,
+* view the overall reporting.
+
+**i. Browse Days**
+
+To change the day, click on the calendar where the date is displayed, as shown in the screenshot below.
 
 .. image:: ../images/image3.png
 
-Clicking the **<** button takes you to the previous day; clicking the **>** button takes you to the next day.
+**ii. Manually Record Attendance**
 
-**ii. Manually entering attendance**
-This function is intended for authorized personnel (e.g., reception staff) to manually record an employee’s attendance.
+This function is reserved for authorized personnel (e.g., receptionists) to manually record an employee's attendance.
 
-1. Click on the **Enter attendance** button.
+1. Click the **Enter Attendance** button.
 
-   .. image:: ../images/image4.png
+.. image:: ../images/image4.png
 
-2. A dialog box opens: select the employee concerned as well as their site.
+2. In the dialog box that opens, select:
 
-   .. image:: ../images/image5.png
+* The employee concerned;
 
-3. Click **Validate** to save the attendance.
+* The corresponding site
 
-Once validated, the attendance appears in the day’s summary table.
+.. image:: ../images/image5.png
 
-**Important**: each employee must clock in **twice a day**:
+3. Click **Validate** to record the attendance; it will be immediately displayed in the daily summary table.
 
-* **Clock In**: arrival time
-* **Clock Out**: departure time.
+**Important**: Each employee must clock in **twice a day**:
 
-**iii. Downloading the daily attendance report**
+* **Entry**: arrival time;
+* **Exit**: Departure time.
 
-1. Navigate to the day for which you want to generate a report.
-2. Click the **Attendance Report** button.
+**iii. Download the daily attendance report**
 
-   .. image:: ../images/image6.png
+You can generate a daily attendance report to track your employees' activity.
 
-3. An Excel file containing all employees’ attendance for the selected day is automatically downloaded.
+1. Select the day for which you would like to view the report.
 
-   .. image:: ../images/image7.png
+2. Click the **Export** button.
 
-**File structure**:
+.. image:: ../images/image6.png
 
-* **Employee**: employee’s name
-* **Arrival / Departure**: check-in/out times
-* **Site**: location of the attendance
-* **Delay Value**: duration of any delay
-* **Overtime**: hours worked beyond the standard
-* **Balance**: difference between expected and actual worked time.
+3. The Excel file containing all employees' attendance records for the selected day will be automatically downloaded.
 
-**iv. Viewing daily attendance statistics**
+.. image:: ../images/image7.png
+
+**File Structure**:
+
+* **Employee**: Employee name;
+* **In/Out**: Clock-in time;
+* **Site**: Clock-in location;
+* **Late by**: Length of time late, if any;
+* **In/Out Type**: Clocking method;
+
+**iv. View Daily Attendance Statistics**
 
 .. image:: ../images/image8.png
 
 You can view:
 
-* The number of employees who arrived on time
-* The number of late employees
-* Attendance, lateness, and punctuality percentages, displayed on the right-hand side of the dashboard.
+* The number of employees who arrived on time;
+* The number of employees who were late;
+* The attendance, lateness, and punctuality percentages, displayed on the right side of the dashboard.
 
-**v. Viewing attendance details**
+**v. View Attendance Details**
 
 .. image:: ../images/image9.png
 
-The displayed data includes the same columns as the Excel report: arrival and departure times, site, delay, overtime, and balance.
+The data displayed reflects the columns in the Excel report: arrival and departure times, location, lateness, overtime, and balance.
 
-You can also use the following options: search by employee name, filter by site, and navigate between pages using the pagination menu.
+You can also use the following options to search by employee name, filter by location, and switch between pages using the pagination menu.
 
-**vi. Viewing global reporting**
-The global reporting feature allows you to analyze employees’ attendance trends over an extended period (month, quarter, year). Unlike the daily dashboard, this view provides a global summary to help evaluate punctuality and attendance at the company or department level.
+**vi. View general reporting**
+General reporting allows you to analyze employee attendance trends over an extended period (month, quarter, year). Unlike the daily dashboard, this view provides an overall summary to help assess punctuality and attendance at the company or department level.
 
-1. From the **Main Dashboard**, click the **View Global Reporting** link.
+1. From the **Main Dashboard**, click on the **View General Reporting** link.
 
-   .. image:: ../images/image10.png
+.. image:: ../images/image10.png
 
-2. You will automatically be redirected to the **second Dashboard**, dedicated to global analysis.
+2. You will be automatically redirected to the **Second Dashboard**, dedicated to overall analyses.
 
-   .. image:: ../images/image11.png
+.. image:: ../images/image11.png
 
 3. Select the desired period (**month, quarter, year**) using the available filters.
 
 Configure your platform
-=======================================
-The initial platform setup is reserved for users with the **Administrator** role. It allows you to define the company’s key structures: **sites, working hours, departments**, and **positions**.
+========================================
 
-All these options are accessible from the **Settings** tab.
+The initial configuration is **reserved for users with the Administrator role**. It allows you to define the essential elements of the company:
 
-**i. Adding Sites**
+* **Sites**
+* **Working Hours**
+* **Departments**
+* **Positions**
 
-1. Go to the **Settings** tab. You are automatically redirected to the **Sites** sub-tab.
+All these options are accessible from the **Settings tab** of the platform.
+
+**i. Add Sites**
+
+1. Go to the **Settings** tab. You are automatically redirected to the **Sites** sub-tab. Then, click the Add Site button to create and configure a new site within your company.
 
    .. image:: ../images/image12.png
 
-2. Click the **Add Site** button.
+2. A dialog box will open. Enter the following information:
 
-   .. image:: ../images/image13.png
+* **Site Name**;
+* **Phone Number** (used for the WhatsApp time and attendance integration);
+* **Site Address**;
+* **Geographic Coordinates** (click **Get Location**, making sure to enable geolocation on your device).
 
-3. A dialog box opens. Fill in the following information:
+.. image:: ../images/image13.png
 
-   * **Site name**
-   * **Phone number** (used for WhatsApp attendance integration)
-   * **Site address**
-   * **Geographic coordinates** (click **Get Location**, ensuring geolocation is enabled on your device).
+3. Click **Next** to set the working hours:
 
-     .. image:: ../images/image14.png
+* Select the **working days**;
+* Indicate the **opening and closing hours** (e.g., 8:30 a.m. – 5:30 p.m.).
 
-4. Click **Next** to define working hours:
+.. image:: ../images/image14.png
 
-   * Select **working days**
-   * Indicate **opening and closing hours** (e.g., 08:30 – 17:30).
+4. Click **Validate** to finalize.
 
-     .. image:: ../images/image15.png
+Once validated, a **QR Code** is automatically generated. It will serve as a time clock for employees at the site in question.
 
-5. Click **Validate** to finalize.
+.. image:: ../images/image15.png
 
-Once validated, a **QR Code** is automatically generated. This QR Code is used for employees’ attendance at the given site.
+**Tip**: Before printing or distributing, test the QR Code to ensure it redirects to the configured WhatsApp number.
+
+**ii. View and edit a site**
+
+1. Still in the **Sites** sub-tab, view the list of sites already created.
 
 .. image:: ../images/image16.png
 
-**Tip**: before printing or sharing, test the QR Code to make sure it redirects correctly to the configured WhatsApp number.
+2. To modify or delete a site, click **Edit Site**:
 
-**ii. Viewing and editing a site**
+* You can modify the **name**, **phone number**, **geographic coordinates**, and **hours**;
+* You can also **delete** a site if necessary.
 
-1. Still in the **Sites** sub-tab, view the list of already created sites.
+3. To download the QR code for an existing site, click **Download** at the bottom of **Edit Site**.
 
-   .. image:: ../images/image17.png
+**iii. Configure Working Hours**
 
-2. To edit or delete a site, click the **Edit** button:
+1. Go to the **Hours** sub-tab in the **Settings** tab.
 
-   * You can update the **name**, **phone number**, **geographic coordinates**, and **working hours**
-   * You can also **delete** a site if necessary.
+2. Select the relevant site from the drop-down list.
 
-3. To download a site’s QR Code, click the **Download** icon next to the Edit button.
+.. image:: ../images/image17.png
 
-**iii. Configuring working hours**
-
-1. Go to the **Working Hours** sub-tab under **Settings**.
-
-2. Select the relevant site from the dropdown list.
-
-   .. image:: ../images/image18.png
-
-3. Adjust the hours as needed (working days, opening/closing hours).
+3. Modify the hours as desired (working days, opening/closing hours).
 
 4. Save your changes by clicking **Validate**.
 
-**iv. Configuring departments**
+**iv. Configure Departments**
 
 1. Go to the **Department** sub-tab.
 
-   .. image:: ../images/image19.png
+.. image:: ../images/image18.png
 
 2. You can:
 
-   * View the list of existing departments
-   * **Edit** a department’s name using the **Edit** button
-   * **Delete** a department using the **Edit** button.
+* View the list of existing departments;
+* **Modify** a department name using the **edit** button;
+* **Delete** a department using the **edit** button.
 
-**v. Configuring positions**
+**v. Configure Positions**
 
 1. Go to the **Position** sub-tab.
 
-   .. image:: ../images/image20.png
+.. image:: ../images/image19.png
 
 2. You can:
 
-   * View all company positions
-   * **Edit** the title or description of a position
-   * **Delete** an existing position using the Edit button.
+* View all positions in the company;
+* **Modify** a position title or description;
+* **Delete** an existing position using the edit button.
 
 Employee Management
 ============================
 
-This is done from the **Employee** tab.
+This is done on the Employees tab.
+
+.. image:: ../images/image20.png
+
+On this tab, you can view the employees registered in the company, add an employee, edit an employee's information, or delete an employee.
+
+**i. Add an Employee**
+
+By clicking the **Add Employee** button, a dialog box will open and you will enter the employee's name, phone number, email address, position, and department.
 
 .. image:: ../images/image21.png
 
-In this tab, you can view registered employees, add a new employee, edit employee information, or delete an employee.
+Note: For the phone number, make sure you enter the number exactly as it is entered on WhatsApp (for example, numbers without a 6 like 23789898989 and numbers with a 6 like 237689898989).
+
+**ii. Viewing, Editing, and Deleting an Employee**
+
+Everything works exactly as in the other cases. From the edit button, you can choose either the edit or delete option, depending on what you want to do.
 
 .. image:: ../images/image22.png
-
-**i. Adding an employee**
-By clicking the **Add Employee** button, you can add a new employee. A dialog box opens, and you must enter the employee’s name, phone number, email address, position, and department.
-
-.. image:: ../images/image23.png
-
-⚠️ **Important**: For the phone number, make sure to enter it exactly as it is on WhatsApp (e.g., numbers without 6 like `23789898989`, and numbers with 6 like `237689898989`).
-
-**ii. Viewing, editing, and deleting an employee**
-The process is the same as in other cases. Using the **Edit** button, you can choose either to modify or to delete the employee depending on what you want to do.
-
-.. image:: ../images/image24.png
 
 Account Management
 =========================
 
-This is done from the **Account** tab. Only users with the role of **Admin** or **Account Manager** can see this tab.
+This is done in the **Company Space** tab. Only users with the Admin or Account Manager role can see this tab.
+
+.. image:: ../images/image23.png
+
+In this section, there are two main features: Add a New Company and Add a User.
+
+**i. Add a company**
+
+This feature allows you to create a new company to which you wish to sell the timekeeping tool. You must add the company here and add a user who will manage it.
+
+By clicking the **Add Company** button, a dialog box will open and you must enter the information for the company you wish to add at this level.
+
+.. image:: ../images/image24.png
+
+.. image:: ../images/image241.png
+
+You must enter the company name, the name of a company manager, the email address, and phone number of the company or company manager, then click the Confirm button to complete the company creation. You cannot create two companies with the same phone number.
+
+**ii. View, edit, and delete companies.**
 
 .. image:: ../images/image25.png
 
-This section has two main features: Add a new company and Add a user.
+Once you create a company, it is automatically added to the list of companies, as shown in the image above. Using the edit button on the far right of each company, you can modify the company's information by clicking Edit or delete the company by clicking Delete.
 
-**i. Adding a company**
-This feature allows you to create a new company to which you want to sell the attendance tool. You must add the company here and then add a user to manage it.
+Note: If you have the Account Manager role, you can only view and modify companies you have added. Therefore, you cannot modify a company added by the administrator or another user with the Account Manager role.
 
-Clicking the **Add Company** button opens a dialog box where you must fill in the company’s details.
+**iii. Add a User**
+
+Generally, when you create a company, you need to add a user to that company who will manage it. You must grant them the Admin role.
+
+In the User sub-tab, simply click the Add User button to trigger the process of adding a new user.
 
 .. image:: ../images/image26.png
 
+This will open a dialog box and you will need to fill in the various fields for this user.
+
 .. image:: ../images/image27.png
 
-You must provide the company name, the name of a company representative, email, and phone number, then click **Validate** to complete the company creation. You cannot create two companies with the same phone number.
+It will be up to you to send these credentials to the user in question so they can access the platform to manage their business. These include their email address and password. Every user needs these two pieces of information to log in to the platform.
 
-**ii. Viewing, editing, deleting companies**
+**i. View, edit, and delete a user.**
 
 .. image:: ../images/image28.png
 
-When you create a new company, it is automatically added to the list of companies, as shown above. Using the Edit button on the far right of each company, you can:
+When you add a new user, they are automatically added to the user list, as shown in the image above. Using the edit button on the far right of each user, you can modify a user's information by clicking Edit or, if possible, delete them by clicking Delete.
 
-* Edit the company’s information (click **Edit**)
-* Delete the company (click **Delete**).
-
-**Note**: If you have the **Account Manager** role, you can only view and edit companies you added yourself. You cannot edit a company created by an Admin or another Account Manager.
-
-**iii. Adding a user**
-Generally, when you create a company, you must add a user to manage it and assign them the **Admin** role.
-
-In the **User** sub-tab, click the **Add User** button to start the process.
-
-.. image:: ../images/image29.png
-
-A dialog box opens where you must fill in the user’s details.
-
-.. image:: ../images/image30.png
-
-You are responsible for sending the credentials (email and password) to the user so they can access the platform to manage their company.
-
-**iv. Viewing, editing, deleting users**
-
-.. image:: ../images/image31.png
-
-When you add a new user, they automatically appear in the list, as shown above. Using the Edit button on the far right of each user, you can:
-
-* Modify the user’s information (click **Edit**)
-* Delete the user if necessary (click **Delete**).
-
-**Note**: If you have the **Account Manager** role, you can only view and edit users you created yourself. You cannot edit a user added by an Admin or another Account Manager.
+NB: If you have the Account Manager role, you can only view and edit users you have added. Therefore, you cannot edit a user added by the administrator or another Account Manager.

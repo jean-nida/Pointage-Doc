@@ -1,81 +1,88 @@
 Aperçu
 =========
 
-La plateforme de pointage développée par **Kaeyros Analytics** permet aux clients d’assurer deux fonctions principales :
+La plateforme de pointage développée par **Kaeyros Analytics** permet deux types d’utilisation :
 
-* **Gérer les présences** et les utilisateurs de leur propre entreprise ;
-* **Distribuer et administrer la solution** pour le compte d’autres structures clientes (pour les clients ayant le statut de **Reseller**).
+* **Administration interne** : suivi des présences et gestion des utilisateurs de votre entreprise ;
+* **Distribution** : gestion de la solution pour d’autres structures clientes (fonction réservée aux comptes **Reseller**).
 
-Cette section détaille les différentes étapes d’utilisation, à commencer par la connexion à la plateforme d’administration.
+Ce guide décrit étape par étape l’utilisation de la plateforme, depuis la connexion jusqu’au reporting.
 
-Se connecter à la plateforme d’administration
-==============================================
+Connexion à la plateforme
+====================================
 
 L’accès à la plateforme d’administration se fait via un navigateur web. Voici les étapes à suivre pour se connecter :
 
-1. **Ouvrez votre navigateur** (Google Chrome, Firefox, Edge, etc.) ;
-2. Saisissez l’URL suivante : « https://pointing-front.kaeyros.org » ;
-3. Renseignez les **identifiants fournis** lors de la souscription au **service** (adresse e-mail et mot de passe) ;
-4. Cliquez sur **« Connexion »** pour accéder à votre espace.
+* **Ouvrez votre navigateur** (Google Chrome, Firefox, Edge, etc.) ;
+* Saisissez l’URL suivante : « https://pointing-front.kaeyros.org » ;
+* Renseignez les **identifiants fournis** lors de la souscription au **service** (adresse e-mail et mot de passe) ;
+* Cliquez sur **« Connexion »** pour accéder à votre espace.
 
 .. image:: ../images/image1.png
 
-En cas d’oubli de mot de passe, veuillez nous contacter pour obtenir un nouveau mot de passe. Une fois connecté, vous accédez directement au tableau de bord de reporting, où vous pouvez consulter les données de présence des employés pour une journée donnée.
+En cas d’oubli de mot de passe, veuillez nous contacter afin d’en obtenir un nouveau.
+Une fois connecté, vous aurez un accès direct aux journaux de présence, où vous pourrez consulter les données de présence des employés pour la journée de votre choix.
 
 .. image:: ../images/image2.png
 
-Dashboard de reporting
-=================================
+Journaux de présence
+===========================
 
-Une fois connecté au tableau de bord, vous pouvez visualiser les présences pour une journée donnée, saisir manuellement une présence, télécharger le rapport de présence et consulter le reporting global.
+Une fois connecté aux journaux de présence, vous pouvez :
 
-**i. Naviguer entre les jours**
+* visualiser les présences pour une journée donnée,
+* saisir manuellement une présence,
+* télécharger le rapport de présence,
+* consulter le reporting global.
 
-La navigation entre les jours s’effectue à l’aide des deux boutons suivants :
+**i. Parcourir les jours**
+
+Pour changer de jour, cliquez sur le calendrier où la date est affichée, comme illustré dans la capture ci-dessous.
 
 .. image:: ../images/image3.png
 
-En cliquant sur le bouton **<**, vous accédez au jour précédent ; en cliquant sur le bouton **>**, vous accédez au jour suivant.
+**ii. Enregistrer manuellement une présence**
 
-**ii. Entrer manuellement une présence**
+Cette fonction est réservée aux personnels autorisés (ex. : agent d’accueil) pour saisir la présence d’un employé de manière manuelle.
 
-Cette fonction est destinée aux personnels autorisés (ex. : agent d’accueil) pour enregistrer la présence d’un employé manuellement.
-
-1. Cliquez sur le bouton **Entrer une présence**.
+1. Cliquez sur le bouton **Saisir la présence**.
 
 .. image:: ../images/image4.png
 
-2. Une boîte de dialogue s’ouvre : sélectionnez l’employé concerné ainsi que son site.
+2. Dans la boîte de dialogue qui s’ouvre, sélectionnez : 
+
+* L’employé concerné ; 
+* Le site correspondant
 
 .. image:: ../images/image5.png
 
-3. Cliquez sur **Valider** pour enregistrer la présence.  
-Une fois validée, la présence s’affiche dans le tableau récapitulatif de la journée.
+3. Cliquez sur **Valider** pour enregistrer la présence, elle sera immédiatement affichée dans le tableau récapitulatif de la journée. 
 
 **Important** : chaque employé doit pointer **deux fois par jour** :
 
-* **Clock In** : heure d’arrivée ;
-* **Clock Out** : heure de départ.
+* **Entrée** : heure d’arrivée ;
+* **Sortie** : heure de départ.
 
 **iii. Télécharger le rapport journalier des présences**
 
-1. Naviguez jusqu’au jour pour lequel vous souhaitez générer un rapport.  
-2. Cliquez sur le bouton Rapport de présence.
+Vous pouvez générer un rapport quotidien des présences pour suivre l’activité de vos employés.
+
+1. Sélectionnez le jour pour lequel vous souhaitez obtenir le rapport.  
+2. Cliquez sur le bouton **Exporter**.
 
 .. image:: ../images/image6.png
 
-3. Le fichier Excel contenant les présences de tous les employés pour la journée sélectionnée est automatiquement téléchargé.
+3. Le fichier Excel contenant les présences de tous les employés pour la journée choisie sera automatiquement téléchargé.
 
 .. image:: ../images/image7.png
 
 **Structure du fichier** :
 
 * **Employé** : nom de l’employé ;
-* **Arrivée / Départ** : heures de pointage ;
+* **Entrée / Sortie** : heures de pointage ;
 * **Site** : lieu du pointage ;
-* **Valeur de Retard** : durée du retard éventuel ;
-* **Heures supplémentaires** : heures travaillées au-delà de la normale ;
-* **Solde** : différence entre le temps prévu et le temps réellement effectué.
+* **En retard de** : durée du retard éventuel ;
+* **Type entrée / sortie** : Maniere dont le pointage s'effectue ;
 
 **iv. Visualiser les statistiques journalières des présences**
 
@@ -91,7 +98,7 @@ Vous pouvez consulter :
 
 .. image:: ../images/image9.png
 
-2. Les données affichées reprennent les colonnes du rapport Excel : heures d’arrivée et de départ, site, retard, heures supplémentaires et solde.
+Les données affichées reprennent les colonnes du rapport Excel : heures d’arrivée et de départ, site, retard, heures supplémentaires et solde.
 
 Vous pouvez aussi utiliser les options suivantes pour faire une recherche à partir du nom de l’employé, filtrer par le site, et basculer entre les pages en utilisant le menu de pagination.
 
@@ -112,41 +119,44 @@ Le reporting général permet d’analyser les tendances de présence des employ
 Paramétrer sa plateforme
 ===================================
 
-La configuration initiale de la plateforme est réservée aux utilisateurs disposant du rôle **Administrateur**. Elle permet de définir les structures clés de l’entreprise : **sites, horaires de travail, départements** et **postes**.
+La configuration initiale est **réservée aux utilisateurs disposant du rôle d’Administrateur**.
+Elle permet de définir les éléments essentiels de l’entreprise :
 
-Toutes ces options sont accessibles depuis l’onglet Paramètres.
+* **Sites**
+* **Horaires de travail**
+* **Départements**
+* **Postes**
+
+Toutes ces options sont accessibles depuis l’**onglet Paramètres** de la plateforme.
+
 
 **i. Ajouter les Sites**
 
-1. Accédez à l’onglet **Paramètres**. Vous êtes automatiquement redirigé vers le sous-onglet **Sites**.
+1. Pour ajouter un nouveau site, commencez par accéder à l’onglet Paramètres. Vous serez automatiquement dirigé vers le sous-onglet Sites. Ensuite, cliquez sur le bouton Ajouter un site pour créer et configurer un nouveau site au sein de votre entreprise.
 
-.. image:: ../images/image12.png
+.. image:: ../images/image12.png 
 
-2. Cliquez sur le bouton **Ajouter un site**. 
-
-.. image:: ../images/image13.png
-
-3. Une boîte de dialogue s’ouvre. Renseignez les informations suivantes :
+2. Une boîte de dialogue s’ouvre. Renseignez les informations suivantes :
 
 * **Nom du site** ;
 * **Numéro de téléphone** (utilisé pour l’intégration WhatsApp du pointage) ;
 * **Adresse du site** ;
 * **Coordonnées géographiques** (cliquez sur **Obtenir la localisation**, en veillant à activer la géolocalisation sur votre appareil).
 
-.. image:: ../images/image14.png
+.. image:: ../images/image13.png
 
-4. Cliquez sur **Suivant** pour définir les horaires de travail :
+3. Cliquez sur **Suivant** pour définir les horaires de travail :
 
 * Sélectionnez les **jours ouvrables** ;
 * Indiquez les **heures d’ouverture et de fermeture** (ex. : 08h30 – 17h30).
 
-.. image:: ../images/image15.png
+.. image:: ../images/image14.png
 
-5. Cliquez sur **Valider** pour finaliser.
+4. Cliquez sur **Valider** pour finaliser.
 
 Une fois validé, un **QR Code** est automatiquement généré. Il sert de pointage pour les employés sur le site concerné.
 
-.. image:: ../images/image16.png
+.. image:: ../images/image15.png
 
 **Conseil** : avant impression ou diffusion, testez le QR Code pour vérifier qu’il redirige bien vers le numéro WhatsApp configuré.
 
@@ -154,21 +164,21 @@ Une fois validé, un **QR Code** est automatiquement généré. Il sert de point
 
 1. Toujours dans le sous-onglet **Sites**, consultez la liste des sites déjà créés.
 
-.. image:: ../images/image17.png
+.. image:: ../images/image16.png
 
-4. Pour modifier ou supprimer un site, cliquez sur le bouton **Éditer** :
+2. Pour modifier ou supprimer un site, cliquez sur **Éditer le site** :
 
 * Vous pouvez modifier le **nom**, le **numéro de téléphone**, les **coordonnées géographiques** et les **horaires** ;
 * Vous pouvez également **supprimer** un site si nécessaire.
 
-5. Pour télécharger le QR Code d’un site existant, cliquez sur l’icône Télécharger à côté du bouton Éditer.
+3. Pour télécharger le QR Code d’un site existant, cliquez sur **Télécharger** en bas de **Éditer un site**.
 
 **iii. Configurer les horaires de travail**
 
 1. Accédez au sous-onglet **Horaires** dans l’onglet **Paramètres**.  
 2. Sélectionnez le site concerné dans la liste déroulante.
 
-.. image:: ../images/image18.png
+.. image:: ../images/image17.png
 
 3. Modifiez les horaires comme souhaité (jours ouvrables, heures d’ouverture/fermeture).  
 4. Enregistrez vos modifications en cliquant sur **Valider**.
@@ -177,7 +187,7 @@ Une fois validé, un **QR Code** est automatiquement généré. Il sert de point
 
 1. Rendez-vous dans le sous-onglet **Département**.
 
-.. image:: ../images/image19.png
+.. image:: ../images/image18.png
 
 2. Vous pouvez :
 
@@ -189,7 +199,7 @@ Une fois validé, un **QR Code** est automatiquement généré. Il sert de point
 
 1. Accédez au sous-onglet **Poste**.
 
-.. image:: ../images/image20.png
+.. image:: ../images/image19.png
 
 2. Vous pouvez :
 
@@ -200,19 +210,17 @@ Une fois validé, un **QR Code** est automatiquement généré. Il sert de point
 Gestion des employés
 ===========================
 
-Cela se fait sur l’onglet Employé.
+Cela se fait sur l’onglet Employés.
 
-.. image:: ../images/image21.png
+.. image:: ../images/image20.png
 
 Sur cet onglet, on peut visualiser les employés enregistrés dans l’entreprise, ajouter un employé, modifier les informations d’un employé ou supprimer un employé.
 
-.. image:: ../images/image22.png
-
 **i. Ajouter un employé**
 
-En cliquant sur le bouton Ajouter employés, vous pouvez ajouter un employé. Une boîte de dialogue va s’ouvrir et vous allez renseigner le nom de l’employé, son numéro de téléphone, l’adresse mail, le poste et le département de l’employé.
+En cliquant sur le bouton **Ajouter un employé**, une boîte de dialogue va s’ouvrir et vous allez renseigner le nom de l’employé, son numéro de téléphone, l’adresse mail, le poste et le département de l’employé.
 
-.. image:: ../images/image23.png
+.. image:: ../images/image21.png
 
 Attention : pour le numéro de téléphone, il faut se rassurer de renseigner le numéro tel qu’il est renseigné sur WhatsApp (par exemple, les numéros sans 6 comme 23789898989 et les numéros avec 6 tels que 237689898989).
 
@@ -220,14 +228,14 @@ Attention : pour le numéro de téléphone, il faut se rassurer de renseigner le
 
 Tout se passe exactement comme dans les autres cas. À partir du bouton d’édition, vous pouvez choisir soit l’option de modification, soit celle de suppression selon ce que vous voulez faire.
 
-.. image:: ../images/image24.png
+.. image:: ../images/image22.png
 
 Gestion des comptes
 =======================
 
-Cela se fait dans l’onglet Account. Seuls les utilisateurs qui ont le rôle d’Admin ou d’accountmanager peuvent voir cet onglet.
+Cela se fait dans l’onglet **Espace entreprise**. Seuls les utilisateurs qui ont le rôle d’Admin ou d’account manager peuvent voir cet onglet.
 
-.. image:: ../images/image25.png
+.. image:: ../images/image23.png
 
 Sur cette section, il y a deux principales fonctionnalités : Ajouter une nouvelle société et Ajouter un utilisateur.
 
@@ -237,15 +245,15 @@ Cette fonctionnalité vous permet de créer une nouvelle société à qui vous s
 
 En cliquant sur le bouton **Ajouter une société**, une boîte de dialogue va s’ouvrir et vous devez renseigner les informations de la société que vous voulez ajouter à ce niveau.
 
-.. image:: ../images/image26.png
+.. image:: ../images/image24.png
 
-.. image:: ../images/image27.png
+.. image:: ../images/image241.png
 
 Il faut renseigner le nom de la compagnie, le nom d’un responsable de la compagnie, l’adresse mail et le téléphone de la société ou du responsable d’une société, puis cliquer sur le bouton de validation pour terminer la création de la société. Vous ne pouvez pas créer deux sociétés avec les mêmes numéros de téléphone.
 
 **ii. Visualiser, modifier, supprimer les sociétés.**
 
-.. image:: ../images/image28.png
+.. image:: ../images/image25.png
 
 Lorsque vous créez une nouvelle société, elle s’ajoute automatiquement dans la liste des sociétés comme le montre l’image ci-dessus. En utilisant le bouton d’édition à l’extrême droite de chaque société, vous avez la possibilité de modifier les informations de la société en cliquant sur Modifier ou alors de supprimer la société en cliquant sur Supprimer.
 
@@ -257,17 +265,17 @@ En général, lorsque vous créez une société, il faut ajouter un utilisateur 
 
 Dans le sous-onglet Utilisateur, il suffit de cliquer sur le bouton Ajouter un utilisateur pour déclencher le processus d’ajout d’un nouvel utilisateur.
 
-.. image:: ../images/image29.png
+.. image:: ../images/image26.png
 
 Cela va ouvrir une boîte de dialogue et vous allez devoir renseigner les différents champs concernant cet utilisateur.
 
-.. image:: ../images/image30.png
+.. image:: ../images/image27.png
 
 Ce sera à vous d’envoyer ces identifiants à l’utilisateur en question pour qu’il puisse accéder à la plateforme pour gérer son entreprise. Il s’agit notamment de l’adresse mail et du mot de passe. Tout utilisateur a besoin de ces deux informations pour se connecter à la plateforme.
 
 **i. Visualiser, modifier, supprimer un utilisateur.**
 
-.. image:: ../images/image31.png
+.. image:: ../images/image28.png
 
 Lorsque vous ajoutez un nouvel utilisateur, il s’ajoute automatiquement dans la liste des utilisateurs comme le montre l’image ci-dessus. En utilisant le bouton d’édition à l’extrême droite de chaque utilisateur, vous avez la possibilité de modifier les informations d’un utilisateur en cliquant sur Modifier ou alors de le supprimer dans la mesure du possible en cliquant sur Supprimer.
 

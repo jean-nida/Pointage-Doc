@@ -11,7 +11,7 @@ Pointage Fr documentation
 
 Version 1.0
 
-.. image:: images/image32.png
+.. image:: images/image1.png
 
 Le pointage est le processus qui consiste à enregistrer les heures d’arrivée et de départ des employés sur leur lieu de travail, afin de suivre efficacement leur présence.
 
@@ -31,7 +31,7 @@ Le pointage est le processus qui consiste à enregistrer les heures d’arrivée
 
 .. toctree::
    :maxdepth: 2
-   :caption: Guide de configuration de l'outil étape par étape
+   :caption: Guide pratique de configuration pas à pas
 
    Config_guide/index.rst
 
